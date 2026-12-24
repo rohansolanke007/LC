@@ -24,7 +24,7 @@ public:
     }
 };
 
-//BETTER APPRAOCH  (HASH MAP)
+//BETTER APPRAOCH  (HASH MAP)    T (O(NLogN) + O(n))  S(O(N))
 
 class Solution {
 public:
