@@ -46,6 +46,45 @@ public:
 };
 
 
+//OPTIMAL APPROACH (MOORES VOTING ALGORITHM)  T(O(N))
+
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) {
+
+        int n = nums.size();
+        int cnt = 0;
+        int el = 0;
+        for(int i=0 ; i<n ; i++){
+            if(cnt==0){
+                cnt++;
+                el = nums[i];
+            }
+            else if(nums[i]==el){
+                cnt++;
+            }
+            else{
+                cnt--;
+            }
+        }
+
+        int cnt1 = 0;   // JUST TO COUNT THE NUMBER OF THE TIMES THE ELEMENT APPEARED IN THAT ARRAY TO CHECK THE CONDITION (N/2)
+
+        for(int i = 0; i<n ; i++){
+            if(nums[i]==el){
+                cnt1++;
+            }
+        }
+
+        if(cnt1>n/2){
+            return el;
+        }
+
+        return -1;
+    }
+};
+
+
 
 
 
