@@ -1,4 +1,4 @@
-//Longest Consecutive Sequence | Google Interview Question |
+//128. Longest Consecutive Sequence | Google Interview Question |
 
 // BETTER SOLUTION
 class Solution {
